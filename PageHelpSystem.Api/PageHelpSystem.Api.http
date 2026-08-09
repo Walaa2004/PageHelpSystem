@@ -1,0 +1,6 @@
+@PageHelpSystem.Api_HostAddress = http://localhost:5029
+
+GET {{PageHelpSystem.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

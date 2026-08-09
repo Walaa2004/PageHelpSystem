@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PageHelpSystem.Api/PageHelpSystem.Api.csproj" Id="0947dee3-e0cc-496d-b236-8fa670b5ea88" />
+  <Project Path="PageHelpSystem.Application/PageHelpSystem.Application.csproj" Id="8ec88b20-638b-4e17-93ce-07d3c039b0dc" />
+  <Project Path="PageHelpSystem.Domain/PageHelpSystem.Domain.csproj" Id="412ed903-cfc6-45a7-a9a3-dc0b1bdc8b45" />
+  <Project Path="PageHelpSystem.Infrastructure/PageHelpSystem.Infrastructure.csproj" Id="501bbf08-948e-4ad0-bc5b-6b0ebb56b0e6" />
+</Solution>
